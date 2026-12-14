@@ -10,7 +10,7 @@ const products = [
 const imageUrl = (id: string, width = 900) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=85`
 
 function Brand() {
-  return <a className="brand" href="#home" aria-label="Agro Tech Fertilizer home"><img className="brand-logo" src="/agro-tech-logo.png" alt="" /><span className="brand-name">Agro Tech<small>Fertilizer</small></span></a>
+  return <a className="brand" href="#/home" aria-label="Agro Tech Fertilizer home"><img className="brand-logo" src={`${import.meta.env.BASE_URL}agro-tech-logo.png`} alt="" /><span className="brand-name">Agro Tech<small>Fertilizer</small></span></a>
 }
 
 function Sunflower() {

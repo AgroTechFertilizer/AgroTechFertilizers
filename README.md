@@ -55,6 +55,12 @@ npm run preview
 
 The site loads its display fonts from Google Fonts and its agricultural photography from Unsplash.
 
+## Hosting on GitHub Pages
+
+The repository includes a GitHub Actions workflow that builds and deploys the site whenever changes are pushed to `main`. The build uses the repository path as its Vite base, so the site works at `https://agrotechfertilizer.github.io/AgroTechFertilizers/`.
+
+To enable publishing, open the repository's **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. After the first successful workflow run, GitHub Pages will publish the site at the address above.
+
 ## Contact
 
 - Phone / WhatsApp: +256 787 880970
